@@ -104,7 +104,7 @@
     "redux-thunk": "2.3.0",
     "reflect-metadata": "0.1.13",
     "reselect": "4.0.0",
-    "semver": "7.3.5",
+    "semver": "7.8.6",
     "style-loader": "3.2.1"
   }
 }
